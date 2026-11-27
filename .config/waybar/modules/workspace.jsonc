@@ -12,16 +12,17 @@
     "on-scroll-down": "hyprctl dispatch split-cycleworkspaces +1",
     "on-click": "activate",
     "persistent-workspaces": {
-      "*": 6
+      "*": 5
     },
     "window-rewrite-default": "󰊠",
     "window-rewrite": {
       // --- Work ---
       "alacritty": "",
+      "jetbrains-studio": "󰀴",
       "libreoffice": "󰏆",
       "keepassxc": "󰯄",
       "firefox": "󰈹",
-      "code": "",
+      "code": "",
       "azahar": "",
       "joplin": "󰹕",
       "mousepad": "󱓧",

@@ -6,9 +6,10 @@
 hl.config({
     general = {
         gaps_in  = 2,
-        gaps_out = 4,
+        gaps_out = 2,
 
         border_size = 3,
+
 
         col = {
             active_border   = {colors = {"rgba(0bccdfff)", "rgba(de15dcff)"}, angle=45},
@@ -35,7 +36,7 @@ hl.config({
         shadow = {
             enabled      = false,
             range        = 4,
-            render_power = 10,
+            render_power = 4,
             color        = 0xee1a1a1a,
         },
 
@@ -44,10 +45,12 @@ hl.config({
             size      = 5,
             passes    = 3,
             vibrancy  = 0.1300,
-            variant   = {
-                    "acrylic",  
-            },
         },
+
+        wobble = {
+            enabled = true,
+        },
+
     },
 
     animations = {
@@ -78,24 +81,24 @@ hl.curve("fade_spring",         { type = "spring", mass = 1, stiffness = 30,    
 hl.curve("gentle_bounce",       { type = "spring", mass = 1, stiffness = 50,        dampening = 10          })
 
 hl.animation({ leaf = "global",        	        enabled = true,  speed = 10,   	bezier = "default"      })
-hl.animation({ leaf = "border",        	        enabled = true,  speed = 2.39, 	bezier = "easeOutQuint" })
-hl.animation({ leaf = "windows",       	        enabled = true,  speed = 1.5, 	spring = "rubber"})
-hl.animation({ leaf = "windowsIn",     	        enabled = true,  speed = 1,  	spring = "rubber",                  style = "popin 90%" })
-hl.animation({ leaf = "windowsOut",    	        enabled = true,  speed = 1, 	spring = "rubber",                  style = "popin 90%" })
-hl.animation({ leaf = "fadeIn",        	        enabled = true,  speed = 1.23, 	bezier = "almostLinear" })
-hl.animation({ leaf = "fadeOut",       	        enabled = true,  speed = 1.26, 	bezier = "almostLinear" })
-hl.animation({ leaf = "fade",          	        enabled = true,  speed = 2.03, 	bezier = "quick"        })
-hl.animation({ leaf = "layers",        	        enabled = true,  speed = 1.81, 	bezier = "easeOutQuint" })
+hl.animation({ leaf = "border",        	        enabled = true,  speed = 4.39, 	bezier = "easeOutQuint" })
+hl.animation({ leaf = "windows",       	        enabled = true,  speed = 10.5, 	spring = "rubber"})
+hl.animation({ leaf = "windowsIn",     	        enabled = true,  speed = 9.9,  	spring = "rubber",                  style = "popin 90%" })
+hl.animation({ leaf = "windowsOut",    	        enabled = true,  speed = 9.8, 	spring = "rubber",                  style = "popin 90%" })
+hl.animation({ leaf = "fadeIn",        	        enabled = true,  speed = 2.1, 	bezier = "almostLinear" })
+hl.animation({ leaf = "fadeOut",       	        enabled = true,  speed = 2.12, 	bezier = "almostLinear" })
+hl.animation({ leaf = "fade",          	        enabled = true,  speed = 2.5, 	bezier = "quick"        })
+hl.animation({ leaf = "layers",        	        enabled = true,  speed = 3.81, 	bezier = "easeOutQuint" })
 hl.animation({ leaf = "layersIn",      	        enabled = true,  speed = 2,    	bezier = "easeOutQuint", 	        style = "fade"      })
 hl.animation({ leaf = "layersOut",     	        enabled = true,  speed = 2.5,  	bezier = "linear",       	        style = "fade"      })
-hl.animation({ leaf = "fadeLayersIn",           enabled = true,  speed = 1.79, 	bezier = "almostLinear" })
-hl.animation({ leaf = "fadeLayersOut", 	        enabled = true,  speed = 1.39, 	bezier = "almostLinear" })
-hl.animation({ leaf = "workspaces",             enabled = true,  speed = 1.94, 	bezier = "linear", 	                style = "slidevert" })
-hl.animation({ leaf = "workspacesIn",  	        enabled = true,  speed = 7,    	bezier = "easeOutBack",		        style = "slidevert" })
-hl.animation({ leaf = "workspacesOut", 	        enabled = true,  speed = 7, 	bezier = "easeOutBack",		        style = "slidevert" })
-hl.animation({ leaf = "zoomFactor",    	        enabled = true,  speed = 5,    	bezier = "quick"        })
-hl.animation({ leaf = "specialWorkspaceIn",     enabled = true,  speed = 2.51, 	spring = "easy"         })
-hl.animation({ leaf = "specialWorkspaceOut",    enabled = true,  speed = 2.51, 	spring = "easy"         }) 
+hl.animation({ leaf = "fadeLayersIn",           enabled = true,  speed = 3.79, 	bezier = "almostLinear" })
+hl.animation({ leaf = "fadeLayersOut", 	        enabled = true,  speed = 3.39, 	bezier = "almostLinear" })
+hl.animation({ leaf = "workspaces",             enabled = true,  speed = 5.94, 	bezier = "linear", 	                style = "slidevert" })
+hl.animation({ leaf = "workspacesIn",  	        enabled = true,  speed = 5.6,    	bezier = "easeOutBack",		        style = "slidevert" })
+hl.animation({ leaf = "workspacesOut", 	        enabled = true,  speed = 6.5, 	bezier = "easeOutBack",		        style = "slidevert" })
+hl.animation({ leaf = "zoomFactor",    	        enabled = true,  speed = 6,    	bezier = "quick"        })
+hl.animation({ leaf = "specialWorkspaceIn",     enabled = true,  speed = 1.81, 	spring = "easy"         })
+hl.animation({ leaf = "specialWorkspaceOut",    enabled = true,  speed = 1.81, 	spring = "easy"         }) 
 
 -- Ref https://wiki.hypr.land/Configuring/Basics/Workspace-Rules/
 -- "Smart gaps" / "No gaps when only"
@@ -138,8 +141,11 @@ hl.config({
 hl.config({
     scrolling = {
         fullscreen_on_one_column    = true,
-        column_width                = 0.85,
+        column_width                = 0.98,
         focus_fit_method            = 0,
+        follow_focus                = 1,
+        direction                   = "right",
     },
 })
+
 

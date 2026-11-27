@@ -3,6 +3,8 @@
   "position": "top",
   "height": 42,
   "spacing": 2,
+  "on-sigusr1": "show",
+  "on-sigusr2": "hide",
   "include": [
     "./modules/groups.jsonc",
     "./modules/distro.jsonc",
